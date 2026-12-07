@@ -36,19 +36,13 @@ Make sure you have Python 3.8+ installed on your system.
 
 ### Installation
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/YoshithaRoyal/AgriSmart.git
-   cd AgriSmart
-   ```
-
-2. **Create a virtual environment (optional but recommended)**
+1. **Create a virtual environment (optional but recommended)**
    ```bash
    python -m venv venv
    source venv/bin/activate  # On Windows use: venv\Scripts\activate
    ```
 
-3. **Install the dependencies**
+2. **Install the dependencies**
    ```bash
    pip install -r requirements.txt
    ```
